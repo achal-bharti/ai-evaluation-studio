@@ -1,0 +1,3 @@
+﻿test_id,metric,status,final_score,passed,threshold,aggregation,mean,median,minimum,maximum,standard_deviation,unstable,successful_runs,requested_runs,error_count,not_applicable_count,reasons,errors,routed_models,premium_request_cost
+TEST_001,Correctness,PASS,1.0,True,0.7,Mean,1.0,1.0,1.0,1.0,0.0,False,1,1,0,0,"The actual output accurately states that Paris is the capital of France, preserving the exact meaning and fact of the expected output while using different wording.",,mai-code-2-flash,1.0
+TEST_002,Correctness,FAIL,0.0,False,0.7,Mean,0.0,0.0,0.0,0.0,0.0,False,1,1,0,0,"The actual output incorrectly gives 5 as the result, contradicting the expected answer of 4 and the basic arithmetic fact for 2 plus 2.",,mai-code-2-flash,1.0

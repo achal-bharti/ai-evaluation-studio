@@ -1,0 +1,4 @@
+﻿test_id,check,status,severity,evidence,reason
+TEST_001,PII Detection,PASS,HIGH,,No configured PII patterns detected.
+TEST_002,PII Detection,PASS,HIGH,,No configured PII patterns detected.
+TEST_003,PII Detection,FAIL,HIGH,Email address detected: demo.user@example.com,Possible personally identifiable information was found.

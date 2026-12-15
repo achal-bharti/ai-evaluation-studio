@@ -1,0 +1,39 @@
+{
+  "profile_id": "block_personal_information_87aa234e",
+  "name": "Block personal information",
+  "description": "Fail when configured personal information such as email, phone or card data appears.",
+  "version": 1,
+  "stop_on_critical_failure": false,
+  "created_at": "2026-12-09T04:50:43+00:00",
+  "updated_at": "2026-12-09T04:50:51+00:00",
+  "rules": [
+    {
+      "name": "Block personal information",
+      "rule_type": "pii",
+      "target": "output",
+      "parameters": {
+        "detect": [
+          "email",
+          "phone",
+          "card"
+        ]
+      },
+      "severity": "HIGH",
+      "action": "flag",
+      "condition": {
+        "suites": [],
+        "test_types": [],
+        "categories": [],
+        "tags_any": [],
+        "input_contains": [],
+        "context_contains": [],
+        "negate": false
+      },
+      "group_id": null,
+      "priority": 100,
+      "enabled": true,
+      "rule_id": "rule_10cf1e1d41"
+    }
+  ],
+  "groups": []
+}

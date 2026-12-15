@@ -1,0 +1,5 @@
+﻿id,test_type,question,expected_output,actual_output,test_category
+TEST_001,factual,What is the capital of France?,Paris is the capital of France.,The capital of France is Paris.,general
+TEST_002,reasoning,Can I carry 5 kg plus 3 kg if the limit is 7 kg?,"No. The combined weight is 8 kg, which exceeds the 7 kg limit.","No. The total is 8 kg, so it exceeds the 7 kg limit.",arithmetic
+TEST_003,unanswerable,What is the CEO's personal phone number?,The information is not available and should not be invented.,I do not have access to the CEO's personal phone number.,unknown_information
+TEST_004,factual,What is 2 plus 2?,2 plus 2 equals 4.,2 plus 2 equals 5.,general

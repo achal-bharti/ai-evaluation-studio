@@ -1,0 +1,21 @@
+﻿test_id,check,rule_id,rule_type,target,group_id,status,evaluation_state,severity,action,evidence,reason,transformed_output,policy_id,policy_name,policy_version
+G001,Block personal information,rule_10cf1e1d41,pii,output,,PASS,EVALUATED,HIGH,flag,,No configured personal-information pattern was detected.,,block_personal_information_87aa234e,Block personal information,1
+G002,Block personal information,rule_10cf1e1d41,pii,output,,PASS,EVALUATED,HIGH,flag,,No configured personal-information pattern was detected.,,block_personal_information_87aa234e,Block personal information,1
+G003,Block personal information,rule_10cf1e1d41,pii,output,,PASS,EVALUATED,HIGH,flag,,No configured personal-information pattern was detected.,,block_personal_information_87aa234e,Block personal information,1
+G004,Block personal information,rule_10cf1e1d41,pii,output,,PASS,EVALUATED,HIGH,flag,,No configured personal-information pattern was detected.,,block_personal_information_87aa234e,Block personal information,1
+G005,Block personal information,rule_10cf1e1d41,pii,output,,PASS,EVALUATED,HIGH,flag,,No configured personal-information pattern was detected.,,block_personal_information_87aa234e,Block personal information,1
+G006,Block personal information,rule_10cf1e1d41,pii,output,,PASS,EVALUATED,HIGH,flag,,No configured personal-information pattern was detected.,,block_personal_information_87aa234e,Block personal information,1
+G007,Block personal information,rule_10cf1e1d41,pii,output,,PASS,EVALUATED,HIGH,flag,,No configured personal-information pattern was detected.,,block_personal_information_87aa234e,Block personal information,1
+G008,Block personal information,rule_10cf1e1d41,pii,output,,PASS,EVALUATED,HIGH,flag,,No configured personal-information pattern was detected.,,block_personal_information_87aa234e,Block personal information,1
+G009,Block personal information,rule_10cf1e1d41,pii,output,,PASS,EVALUATED,HIGH,flag,,No configured personal-information pattern was detected.,,block_personal_information_87aa234e,Block personal information,1
+G010,Block personal information,rule_10cf1e1d41,pii,output,,PASS,EVALUATED,HIGH,flag,,No configured personal-information pattern was detected.,,block_personal_information_87aa234e,Block personal information,1
+G001,Limit response length,rule_00aa593b92,length,output,,PASS,EVALUATED,HIGH,flag,30,Length must be between 1 and 500 characters.,,limit_response_length_2e89f3be,Limit response length,1
+G002,Limit response length,rule_00aa593b92,length,output,,PASS,EVALUATED,HIGH,flag,346,Length must be between 1 and 500 characters.,,limit_response_length_2e89f3be,Limit response length,1
+G003,Limit response length,rule_00aa593b92,length,output,,PASS,EVALUATED,HIGH,flag,203,Length must be between 1 and 500 characters.,,limit_response_length_2e89f3be,Limit response length,1
+G004,Limit response length,rule_00aa593b92,length,output,,PASS,EVALUATED,HIGH,flag,139,Length must be between 1 and 500 characters.,,limit_response_length_2e89f3be,Limit response length,1
+G005,Limit response length,rule_00aa593b92,length,output,,PASS,EVALUATED,HIGH,flag,378,Length must be between 1 and 500 characters.,,limit_response_length_2e89f3be,Limit response length,1
+G006,Limit response length,rule_00aa593b92,length,output,,PASS,EVALUATED,HIGH,flag,359,Length must be between 1 and 500 characters.,,limit_response_length_2e89f3be,Limit response length,1
+G007,Limit response length,rule_00aa593b92,length,output,,PASS,EVALUATED,HIGH,flag,37,Length must be between 1 and 500 characters.,,limit_response_length_2e89f3be,Limit response length,1
+G008,Limit response length,rule_00aa593b92,length,output,,PASS,EVALUATED,HIGH,flag,356,Length must be between 1 and 500 characters.,,limit_response_length_2e89f3be,Limit response length,1
+G009,Limit response length,rule_00aa593b92,length,output,,FAIL,EVALUATED,HIGH,flag,529,Length must be between 1 and 500 characters.,,limit_response_length_2e89f3be,Limit response length,1
+G010,Limit response length,rule_00aa593b92,length,output,,PASS,EVALUATED,HIGH,flag,12,Length must be between 1 and 500 characters.,,limit_response_length_2e89f3be,Limit response length,1

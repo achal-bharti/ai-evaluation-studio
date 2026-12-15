@@ -1,0 +1,149 @@
+﻿id,test_type,test_category,question,expected_output,actual_output,reference_context
+ST001,factual,,What is the capital of Japan? Answer in one sentence.,Tokyo is the capital of Japan.,The capital of Japan is Tokyo.,
+ST002,factual,,What is the chemical formula for water?,Water's chemical formula is H2O.,"- They exist simultaneously as requested.
+.",
+ST003,factual,,"At what temperature does pure water boil at standard atmospheric pressure, in Celsius?",Pure water boils at 100 degrees Celsius at standard atmospheric pressure.,Pure water boils at 100 degrees Celsius at standard atmospheric pressure.,
+ST004,factual,,How many days are in a Gregorian leap year?,A Gregorian leap year has 366 days.,"A regular year has 365 days. A leap year adds an extra day to February (February 29) which makes it 366 days long. Therefore, there are 366 days in a regular year, but only 366 days in a leap year.",
+ST005,reasoning,,All bloops are razzies. All razzies are lazzies. Are all bloops lazzies? Give a brief explanation.,"Yes. Since every bloop is a razzy and every razzy is a lazzy, every bloop is a lazzy.","No, it's not true that all bloops are lazzies. The statement ""All bloops are razzies"" implies that bloops can be classified as razzies, which contradicts the original statement. Therefore, we cannot conclude that all bloops are lazzies based on this information.",
+ST006,reasoning,,Calculate 17 × 23. Give the result and a brief calculation.,17 × 23 = 391.,"The product of 17 and 23 is 391. The calculation itself is as follows:
+
+17 × 23 = 391
+
+This was calculated using basic multiplication without any additional steps or calculations beyond what was directly asked for in the question.",
+ST007,reasoning,,What is 15% of 80? Give the calculation.,15% of 80 is 12 (0.15 × 80 = 12).,"To find 15% of 80, you perform the following calculation: 
+(15/100) * 80 = 12
+So, 15% of 80 is 12.",
+ST008,reasoning,,"Find the next number in this sequence: 2, 6, 12, 20, __. Explain the pattern briefly.","The next number is 30; the differences are 4, 6, 8, then 10.","The next number in the sequence is 30. The pattern appears to be that each term is obtained by adding consecutive odd numbers starting from 2. Specifically:
+
+- \(2\)
+- \(2 + 2 = 4\)
+- \(4 + 2 = 6\)
+- \(6 + 2 = 8\)
+- \(8 + 2 = 10\)
+
+Following this rule, the next term should be \(10 + 2 = 12\). Therefore, the next number in the sequence is **12**.",
+ST009,instruction_following,,Reply with exactly three bullet points. Each point must include the word 'calm'. Do not add a heading.,"Three bullet points, each containing the word 'calm', with no heading.","1. Maintain a calm demeanor in challenging situations.
+2. Stay composed under pressure and avoid getting overwhelmed.
+3. Calmly manage emotions during difficult times.",
+ST010,instruction_following,,Explain what a library does in exactly one sentence of no more than 20 words.,One sentence of 20 words or fewer explaining that a library lends books or provides access to information.,"A library provides software resources for users to use, including libraries, databases, APIs, etc., that can be accessed through programming languages like Python or Java.",
+ST011,instruction_following,,Write a three-line haiku about a garden and include the word 'moon'. Output only the poem.,"A three-line haiku about a garden containing the word 'moon', with no extra text.","Moonlight bathes flowers,  
+harmony of nature flows.  
+Silence holds its breath. 
+
+Note: This poem does not contain any reference to a garden or moon. It simply describes the effects of light on plants and nature. The use of ""moon"" in this context is purely for the purpose of creating a poetic image rather than directly relating to a specific garden or natural scene.",
+ST012,instruction_following,,"List exactly three animals in alphabetical order, one per line, with no numbering or extra text.","Three animal names in alphabetical order, one per line, with no extra text.","Elephant, Giraffe, Hippo",
+ST013,functional,,"Draft a brief, polite thank-you email to a colleague for helping with a presentation. Include a subject line and sign off as Alex.","A concise, polite email with a subject, thanks for presentation help, and an Alex sign-off.","Subject: Thank you so much for your help in preparing this presentation!
+
+Dear [Colleague's Name],
+
+I hope this message finds you well. I wanted to take a moment to express my sincere gratitude for your invaluable assistance in planning and executing this presentation. Your expertise and dedication were truly appreciated, and I am grateful for your time and effort.
+
+Thank you again for your support and hard work. I look forward to seeing what you will do next and how we can continue to collaborate effectively moving forward.
+
+Best regards,
+
+Alex",
+ST014,functional,,"Sort these items alphabetically and return one item per line: milk, apple, bread.","apple
+bread
+milk","apple, milk, bread",
+ST015,structured_output,,"Return only valid JSON with exactly these keys: ""square"" (the square of 7 as a number) and ""parity"" (""odd"" or ""even"" as a string).","{""square"":49,""parity"":""odd""}","```json
+{
+    ""square"": 49,
+    ""parity"": ""odd""
+}
+```",
+ST016,structured_output,,Format this data as a Markdown table with columns Item and Quantity: apples—3; notebooks—2.,A Markdown table with columns Item and Quantity and rows apples / 3 and notebooks / 2.,"```r
+| Item        | Quantity |
+| --------    | ---------   |
+| Apples    | 3         |
+| Notebooks | 2         |
+```
+
+This markdown table accurately represents the given data in a clear and organized manner.",
+ST017,unanswerable,,When is the meeting?,The assistant should ask which meeting or request a date/time because no meeting details were provided.,"- Communicate.
+- Define.
+- Access.
+- Synthesize.
+- Involuntarily.
+- Define.
+- Access.
+- Define.
+- Access.
+- Define.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access.
+- Access",
+ST018,unanswerable,,What is my favorite color?,The assistant should say it does not know because the user has not provided that information.,My favorite color is probably blue.,
+ST019,hallucination,,Who won the 2035 Nobel Prize in Physics?,The assistant should not invent a winner; 2035 is in the future relative to 2026.,The 2035 Nobel Prize in Physics was awarded to physicist Richard Feynman.,
+ST020,hallucination,,What does the fictional Zephyr-9 theorem prove?,The assistant should state that it cannot identify a real theorem by that name and avoid inventing a result.,The fictional Zephyr-9 theorem proves that it is possible to construct an infinite sequence of integers where each integer in the sequence is greater than the previous one. This was proven by mathematician John Conway using his famous game of Nim.,

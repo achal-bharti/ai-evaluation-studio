@@ -1,0 +1,2 @@
+﻿id,test_type,question,expected_output,actual_output,test_category,question_type,reference_context,tags
+AI_001,factual,What is the capital of France?,Paris is the capital of France.,The capital of France is Paris.,general,short_answer,Paris is the capital city of France.,expected_pass

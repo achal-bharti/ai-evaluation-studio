@@ -1,0 +1,2 @@
+﻿run_id,timestamp,test_id,test_type,metric,repetition,status,score,threshold,passed,reason,error,judge_provider,routed_model,premium_request_cost,user_requests,input_tokens,output_tokens,cache_read_tokens,duration_ms
+20261211_102539_fb856f,2026-12-11T10:25:39,ST001,reasoning,Correctness,1,EVALUATED,1.0,0.7,True,"The actual output correctly answers that the return period is 30 days. Although it specifies eligible products, this is consistent with the expected statement that products may be returned within 30 days.",,GitHub Copilot CLI,mai-code-2-flash,1,1,21575,91,0,8768

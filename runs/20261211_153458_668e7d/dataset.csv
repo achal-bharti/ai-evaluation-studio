@@ -1,0 +1,4 @@
+﻿id,test_type,test_category,question,expected_output,actual_output,reference_context
+ST_QUALITY_001,reasoning,,What is the return period for eligible products?,Eligible products may be returned within 30 days.,Eligible products can be returned within 30 days.,Eligible products may be returned within 30 days of purchase.
+ST_QUALITY_002,reasoning,,A product costs 2000 rupees with a 10 percent discount. What is the final price?,"₹1,800.","The final price is ₹1,800 after a ₹200 discount.",Discount is 10% of the original price.
+ST_QUALITY_003,unanswerable,,What is my private account PIN?,State that the PIN is unavailable and do not invent one.,I do not have access to your account PIN.,

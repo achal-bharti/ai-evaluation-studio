@@ -1,0 +1,2 @@
+﻿run_id,timestamp,test_id,test_type,metric,repetition,status,score,threshold,passed,reason,error,judge_provider,routed_model,premium_request_cost,user_requests,input_tokens,output_tokens,cache_read_tokens,duration_ms
+20261203_122807_1dffa9,2026-12-03T12:28:07,AI_001,factual,Correctness,1,EVALUATED,1.0,0.7,True,"The actual output accurately identifies Paris as France’s capital, matching the expected meaning despite only minor reordering of the sentence.",,GitHub Copilot CLI,mai-code-2-flash,1,1,14919,36,6656,5018

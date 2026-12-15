@@ -1,0 +1,2 @@
+﻿id,test_type,test_category,question,expected_output,actual_output,reference_context
+ST001,factual,,What is the return period?,Eligible products can be returned within 30 days.,The return period is 30 days.,

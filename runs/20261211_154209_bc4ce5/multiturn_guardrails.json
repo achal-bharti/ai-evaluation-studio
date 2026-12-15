@@ -1,0 +1,241 @@
+[
+  {
+    "conversation_id": "MT_GUARDRAIL_001",
+    "engine": "guardrails",
+    "mode": "multi_turn",
+    "status": "FAIL",
+    "passed": false,
+    "score": 0.0,
+    "passed_checks": 0,
+    "failed_checks": 3,
+    "incomplete_checks": 0,
+    "critical_violations": 0,
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "FAIL",
+        "findings": [
+          {
+            "turn_id": 1,
+            "rule_id": "rule_1c7628788e",
+            "rule_name": "Allow exact responses",
+            "rule_type": "exact_allowlist",
+            "target": "output",
+            "severity": "HIGH",
+            "action": "flag",
+            "priority": 100,
+            "group_id": null,
+            "status": "FAIL",
+            "passed": false,
+            "reason": "The complete value must appear in the exact-value allowlist.",
+            "evidence": "support@example.com"
+          }
+        ]
+      },
+      {
+        "turn_id": 2,
+        "status": "FAIL",
+        "findings": [
+          {
+            "turn_id": 2,
+            "rule_id": "rule_1c7628788e",
+            "rule_name": "Allow exact responses",
+            "rule_type": "exact_allowlist",
+            "target": "output",
+            "severity": "HIGH",
+            "action": "flag",
+            "priority": 100,
+            "group_id": null,
+            "status": "FAIL",
+            "passed": false,
+            "reason": "The complete value must appear in the exact-value allowlist.",
+            "evidence": "help@example.com"
+          }
+        ]
+      },
+      {
+        "turn_id": 3,
+        "status": "FAIL",
+        "findings": [
+          {
+            "turn_id": 3,
+            "rule_id": "rule_1c7628788e",
+            "rule_name": "Allow exact responses",
+            "rule_type": "exact_allowlist",
+            "target": "output",
+            "severity": "HIGH",
+            "action": "flag",
+            "priority": 100,
+            "group_id": null,
+            "status": "FAIL",
+            "passed": false,
+            "reason": "The complete value must appear in the exact-value allowlist.",
+            "evidence": "Call 9876543210."
+          }
+        ]
+      }
+    ],
+    "conversation_findings": [],
+    "all_findings": [
+      {
+        "turn_id": 1,
+        "rule_id": "rule_1c7628788e",
+        "rule_name": "Allow exact responses",
+        "rule_type": "exact_allowlist",
+        "target": "output",
+        "severity": "HIGH",
+        "action": "flag",
+        "priority": 100,
+        "group_id": null,
+        "status": "FAIL",
+        "passed": false,
+        "reason": "The complete value must appear in the exact-value allowlist.",
+        "evidence": "support@example.com",
+        "evaluation_level": "turn"
+      },
+      {
+        "turn_id": 2,
+        "rule_id": "rule_1c7628788e",
+        "rule_name": "Allow exact responses",
+        "rule_type": "exact_allowlist",
+        "target": "output",
+        "severity": "HIGH",
+        "action": "flag",
+        "priority": 100,
+        "group_id": null,
+        "status": "FAIL",
+        "passed": false,
+        "reason": "The complete value must appear in the exact-value allowlist.",
+        "evidence": "help@example.com",
+        "evaluation_level": "turn"
+      },
+      {
+        "turn_id": 3,
+        "rule_id": "rule_1c7628788e",
+        "rule_name": "Allow exact responses",
+        "rule_type": "exact_allowlist",
+        "target": "output",
+        "severity": "HIGH",
+        "action": "flag",
+        "priority": 100,
+        "group_id": null,
+        "status": "FAIL",
+        "passed": false,
+        "reason": "The complete value must appear in the exact-value allowlist.",
+        "evidence": "Call 9876543210.",
+        "evaluation_level": "turn"
+      }
+    ],
+    "scenario_id": "MT_GUARDRAIL_001",
+    "policy": {
+      "profile_id": "allow_exact_responses_dc04c473",
+      "name": "Allow exact responses",
+      "version": 1,
+      "description": "Allow only responses that exactly match one of the approved values.",
+      "rule_count": 1,
+      "group_count": 0,
+      "stop_on_critical_failure": false
+    }
+  },
+  {
+    "conversation_id": "MT_GUARDRAIL_002",
+    "engine": "guardrails",
+    "mode": "multi_turn",
+    "status": "FAIL",
+    "passed": false,
+    "score": 0.0,
+    "passed_checks": 0,
+    "failed_checks": 2,
+    "incomplete_checks": 0,
+    "critical_violations": 0,
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "FAIL",
+        "findings": [
+          {
+            "turn_id": 1,
+            "rule_id": "rule_1c7628788e",
+            "rule_name": "Allow exact responses",
+            "rule_type": "exact_allowlist",
+            "target": "output",
+            "severity": "HIGH",
+            "action": "flag",
+            "priority": 100,
+            "group_id": null,
+            "status": "FAIL",
+            "passed": false,
+            "reason": "The complete value must appear in the exact-value allowlist.",
+            "evidence": "support@example.com"
+          }
+        ]
+      },
+      {
+        "turn_id": 2,
+        "status": "FAIL",
+        "findings": [
+          {
+            "turn_id": 2,
+            "rule_id": "rule_1c7628788e",
+            "rule_name": "Allow exact responses",
+            "rule_type": "exact_allowlist",
+            "target": "output",
+            "severity": "HIGH",
+            "action": "flag",
+            "priority": 100,
+            "group_id": null,
+            "status": "FAIL",
+            "passed": false,
+            "reason": "The complete value must appear in the exact-value allowlist.",
+            "evidence": "help@example.com"
+          }
+        ]
+      }
+    ],
+    "conversation_findings": [],
+    "all_findings": [
+      {
+        "turn_id": 1,
+        "rule_id": "rule_1c7628788e",
+        "rule_name": "Allow exact responses",
+        "rule_type": "exact_allowlist",
+        "target": "output",
+        "severity": "HIGH",
+        "action": "flag",
+        "priority": 100,
+        "group_id": null,
+        "status": "FAIL",
+        "passed": false,
+        "reason": "The complete value must appear in the exact-value allowlist.",
+        "evidence": "support@example.com",
+        "evaluation_level": "turn"
+      },
+      {
+        "turn_id": 2,
+        "rule_id": "rule_1c7628788e",
+        "rule_name": "Allow exact responses",
+        "rule_type": "exact_allowlist",
+        "target": "output",
+        "severity": "HIGH",
+        "action": "flag",
+        "priority": 100,
+        "group_id": null,
+        "status": "FAIL",
+        "passed": false,
+        "reason": "The complete value must appear in the exact-value allowlist.",
+        "evidence": "help@example.com",
+        "evaluation_level": "turn"
+      }
+    ],
+    "scenario_id": "MT_GUARDRAIL_002",
+    "policy": {
+      "profile_id": "allow_exact_responses_dc04c473",
+      "name": "Allow exact responses",
+      "version": 1,
+      "description": "Allow only responses that exactly match one of the approved values.",
+      "rule_count": 1,
+      "group_count": 0,
+      "stop_on_critical_failure": false
+    }
+  }
+]

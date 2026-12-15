@@ -1,0 +1,2 @@
+﻿run_id,timestamp,test_id,test_type,metric,repetition,status,score,threshold,passed,reason,error,judge_provider,routed_model,premium_request_cost,user_requests,input_tokens,output_tokens,cache_read_tokens,duration_ms
+20261209_141158_ea702e,2026-12-09T14:11:58,Q001,factual,Correctness,1,EVALUATED,1.0,0.7,True,"The actual output correctly identifies the braking system and conveys that an authorized dealer should inspect and repair the vehicle, matching the essential meaning of the expected output.",,GitHub Copilot CLI,mai-code-2-flash,1,1,21612,76,0,5250

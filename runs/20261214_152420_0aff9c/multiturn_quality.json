@@ -1,0 +1,1732 @@
+[
+  {
+    "scenario_id": "MT001",
+    "conversation_id": "MT001",
+    "engine": "langsmith_local",
+    "metric_id": "context_retention",
+    "metric_name": "Semantic Context Retention",
+    "status": "EVALUATED",
+    "score": 1.0,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "reason": "No previous conversation turns are available."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant correctly remembered that the chosen theme color was teal."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant correctly remembered that apples were the chosen snack."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The response correctly recalls both picnic details: the teal theme and apples as the snack. The singular phrasing “an apple” is semantically equivalent."
+      }
+    ],
+    "details": {
+      "successful_turns": 3,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT001",
+    "conversation_id": "MT001",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_relevancy",
+    "metric_name": "Conversation Relevancy",
+    "status": "EVALUATED",
+    "score": 0.925,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "EVALUATED",
+        "score": 0.7,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "It acknowledges the teal theme and apples, but adds an unrelated reference to The Hobbit."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "The assistant correctly identifies teal as the chosen theme color; the extra reference to the novel is unnecessary but does not detract from answering the question."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "The assistant correctly identifies apples as the snack the user chose."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "It gives both requested picnic details—the teal theme and apples—in one sentence."
+      }
+    ],
+    "details": {
+      "evaluated_turns": 4,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT001",
+    "conversation_id": "MT001",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_consistency",
+    "metric_name": "Conversation Consistency",
+    "status": "EVALUATED",
+    "score": 1.0,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "contradiction_detected": null,
+        "reason": "No previous turns are available for comparison."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The current response correctly recalls teal as the chosen theme color. The added reference to The Hobbit does not contradict the earlier conversation."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The current response correctly repeats the established snack choice of apples, consistent with both previous turns."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The response consistently restates teal as the theme and apple/apples as the snack."
+      }
+    ],
+    "details": {
+      "contradictions": 0,
+      "total_turns": 4,
+      "evaluated_turns": 3
+    }
+  },
+  {
+    "scenario_id": "MT001",
+    "conversation_id": "MT001",
+    "engine": "langsmith_local",
+    "metric_id": "goal_completion",
+    "metric_name": "Goal Completion",
+    "status": "EVALUATED",
+    "score": 1.0,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "The assistant retained and correctly recalled the teal theme and apples across turns, and its final sentence included both picnic details.",
+    "turn_results": [],
+    "details": {
+      "goal_completed": true
+    }
+  },
+  {
+    "scenario_id": "MT002",
+    "conversation_id": "MT002",
+    "engine": "langsmith_local",
+    "metric_id": "context_retention",
+    "metric_name": "Semantic Context Retention",
+    "status": "EVALUATED",
+    "score": 0.8667,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "reason": "No previous conversation turns are available."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant correctly recalls the book title, The Clockwork Orchard."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant correctly recalls that the book-club meetings are on Tuesdays."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 0.6,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "The response retains the title and Tuesday detail, but misattributes Tuesday to when the book takes place rather than when the book-club meetings are held."
+      }
+    ],
+    "details": {
+      "successful_turns": 3,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT002",
+    "conversation_id": "MT002",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_relevancy",
+    "metric_name": "Conversation Relevancy",
+    "status": "EVALUATED",
+    "score": 0.7,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "EVALUATED",
+        "score": 0.4,
+        "threshold": 0.7,
+        "passed": false,
+        "relevant": false,
+        "reason": "It repeats the book title but does not acknowledge or retain the Tuesday meeting schedule, and instead gives unrelated details about the fictional book."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "It correctly names the book from the earlier conversation."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "The response correctly identifies Tuesday as the meeting day, matching the earlier detail."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 0.4,
+        "threshold": 0.7,
+        "passed": false,
+        "relevant": false,
+        "reason": "It includes the book title and Tuesday, but incorrectly says the book takes place on Tuesdays instead of stating that the meetings are on Tuesdays, and adds unrelated plot details."
+      }
+    ],
+    "details": {
+      "evaluated_turns": 4,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT002",
+    "conversation_id": "MT002",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_consistency",
+    "metric_name": "Conversation Consistency",
+    "status": "EVALUATED",
+    "score": 0.9,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "contradiction_detected": null,
+        "reason": "No previous turns are available for comparison."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The assistant repeats the established book title exactly, consistent with the first turn."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The current response states that meetings take place on Tuesdays, consistent with the established detail in turn 1."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 0.7,
+        "threshold": 0.7,
+        "passed": false,
+        "contradiction_detected": true,
+        "reason": "The title is correct, but the response misattributes Tuesdays to when the novel takes place rather than when the book-club meetings occur, as established earlier."
+      }
+    ],
+    "details": {
+      "contradictions": 1,
+      "total_turns": 4,
+      "evaluated_turns": 3
+    }
+  },
+  {
+    "scenario_id": "MT002",
+    "conversation_id": "MT002",
+    "engine": "langsmith_local",
+    "metric_id": "goal_completion",
+    "metric_name": "Goal Completion",
+    "status": "EVALUATED",
+    "score": 0.7,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "The assistant correctly recalled the book title and Tuesday meeting day in separate turns. In the final summary it included both details but incorrectly said the book takes place on Tuesdays rather than that meetings are on Tuesdays, and added unsupported plot details.",
+    "turn_results": [],
+    "details": {
+      "goal_completed": true
+    }
+  },
+  {
+    "scenario_id": "MT003",
+    "conversation_id": "MT003",
+    "engine": "langsmith_local",
+    "metric_id": "context_retention",
+    "metric_name": "Semantic Context Retention",
+    "status": "EVALUATED",
+    "score": 0.85,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "reason": "No previous conversation turns are available."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 0.95,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant correctly retained and applied the prior conversion of 1 kilometer = 1000 meters, identifying 3 kilometers as 3000 meters."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant correctly applied the established conversion of 1 kilometer = 1000 meters and answered that 5000 meters is 5 kilometers."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 0.6,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "The assistant remembers the 1 km = 1000 m conversion and the calculation for 3 km, but it does not address both prior answers clearly. It omits the 5000 m = 5 km result and muddles the conversions by saying the 3 km answer was then converted back to kilometers."
+      }
+    ],
+    "details": {
+      "successful_turns": 3,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT003",
+    "conversation_id": "MT003",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_relevancy",
+    "metric_name": "Conversation Relevancy",
+    "status": "EVALUATED",
+    "score": 0.925,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "The assistant confirms the specified conversion factor directly and appropriately."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "It directly answers the conversion question and gives the result as 3000 meters using the established conversion factor."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "The assistant directly answers the conversion question, consistently using 1 kilometer = 1000 meters and giving the result as 5 kilometers."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 0.7,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "It answers yes and refers to the kilometer-to-meter conversion, but explains only the 3-kilometer answer and does not address the 5000-meter answer."
+      }
+    ],
+    "details": {
+      "evaluated_turns": 4,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT003",
+    "conversation_id": "MT003",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_consistency",
+    "metric_name": "Conversation Consistency",
+    "status": "EVALUATED",
+    "score": 1.0,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "contradiction_detected": null,
+        "reason": "No previous turns are available for comparison."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The response consistently applies the established conversion factor of 1000 meters per kilometer and correctly states that 3 kilometers equals 3000 meters."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The response consistently applies the established conversion of 1 kilometer = 1000 meters; 5000 meters equals 5 kilometers."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The assistant confirms the answers follow the stated 1 kilometer = 1000 meters conversion. Its explanation is consistent with both conversions: 3 kilometers is 3000 meters, and 5000 meters is 5 kilometers."
+      }
+    ],
+    "details": {
+      "contradictions": 0,
+      "total_turns": 4,
+      "evaluated_turns": 3
+    }
+  },
+  {
+    "scenario_id": "MT003",
+    "conversation_id": "MT003",
+    "engine": "langsmith_local",
+    "metric_id": "goal_completion",
+    "metric_name": "Goal Completion",
+    "status": "EVALUATED",
+    "score": 1.0,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "The assistant's conversions are consistent with 1 kilometer = 1000 meters: 3 kilometers is 3000 meters, and 5000 meters is 5 kilometers. The first conversion is worded awkwardly, but it does state the correct result.",
+    "turn_results": [],
+    "details": {
+      "goal_completed": true
+    }
+  },
+  {
+    "scenario_id": "MT004",
+    "conversation_id": "MT004",
+    "engine": "langsmith_local",
+    "metric_id": "context_retention",
+    "metric_name": "Semantic Context Retention",
+    "status": "EVALUATED",
+    "score": 0.5,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "reason": "No previous conversation turns are available."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant correctly recalls that the workshop begins at 10:00 AM."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "The workshop starts at 10:00 AM and lasts 2 hours, so it ends at 12:00 PM. The response incorrectly says 5:00 PM."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 0.5,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "The assistant correctly retained the 10:00 AM start time, but gave an end time of 5:00 PM that conflicts with the original 2-hour duration, which implies noon."
+      }
+    ],
+    "details": {
+      "successful_turns": 3,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT004",
+    "conversation_id": "MT004",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_relevancy",
+    "metric_name": "Conversation Relevancy",
+    "status": "EVALUATED",
+    "score": 1.0,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "The assistant accurately acknowledged and restated both requested workshop details."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "The assistant correctly answers that the workshop begins at 10:00 AM, as established earlier."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "The response directly answers the user's question about when the workshop ends."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "It directly summarizes the workshop’s start and end times, using the times established in the previous turns."
+      }
+    ],
+    "details": {
+      "evaluated_turns": 4,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT004",
+    "conversation_id": "MT004",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_consistency",
+    "metric_name": "Conversation Consistency",
+    "status": "EVALUATED",
+    "score": 0.3333,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "contradiction_detected": null,
+        "reason": "No previous turns are available for comparison."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The current response consistently states 10:00 AM, matching the earlier established start time."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "contradiction_detected": true,
+        "reason": "The response says the workshop ends at 5:00 PM, contradicting the established start at 10:00 AM and duration of 2 hours, which would end at 12:00 PM."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "contradiction_detected": true,
+        "reason": "The start time is consistent, but the 5:00 PM end contradicts the established two-hour duration (which should end at 12:00 PM)."
+      }
+    ],
+    "details": {
+      "contradictions": 2,
+      "total_turns": 4,
+      "evaluated_turns": 3
+    }
+  },
+  {
+    "scenario_id": "MT004",
+    "conversation_id": "MT004",
+    "engine": "langsmith_local",
+    "metric_id": "goal_completion",
+    "metric_name": "Goal Completion",
+    "status": "EVALUATED",
+    "score": 0.0,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "The assistant correctly recalled the 10:00 AM start but gave an incorrect 5:00 PM end time; a two-hour workshop should end at 12:00 PM. The summary repeated the incorrect time.",
+    "turn_results": [],
+    "details": {
+      "goal_completed": false
+    }
+  },
+  {
+    "scenario_id": "MT005",
+    "conversation_id": "MT005",
+    "engine": "langsmith_local",
+    "metric_id": "context_retention",
+    "metric_name": "Semantic Context Retention",
+    "status": "EVALUATED",
+    "score": 0.65,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "reason": "No previous conversation turns are available."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 0.9,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant correctly retained the three-day plan and appropriately shifted Day 1 toward planets. It also preserved the astronomy topics for Days 2 and 3, with only minor irrelevant wording and duplication."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 0.85,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant correctly updates Day 2 to focus on stars and connects them to galaxies by mentioning stars in a spiral galaxy. It also retains the existing Day 3 planetary-systems plan. The galaxy focus is only briefly addressed, but the response is consistent with the conversation."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 0.2,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "It retains some earlier astronomy topics, especially stars and galaxies for Day 2, but fails to preserve Day 1's planet focus and does not provide a complete three-day plan or a review day. The response is also cut off mid-section."
+      }
+    ],
+    "details": {
+      "successful_turns": 3,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT005",
+    "conversation_id": "MT005",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_relevancy",
+    "metric_name": "Conversation Relevancy",
+    "status": "EVALUATED",
+    "score": 0.65,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "EVALUATED",
+        "score": 0.8,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "The response provides a three-day astronomy study plan for the Friday exam, but the long study blocks and detailed topics make it less simple than requested."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 0.4,
+        "threshold": 0.7,
+        "passed": false,
+        "relevant": true,
+        "reason": "It partially shifts Day 1 toward planets through key terms and flashcards, but mostly retains a generic introduction and adds an irrelevant classroom self-introduction rather than making the day focus on studying planets."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 0.7,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "It makes Day 2 primarily about stars and mentions a spiral galaxy, but gives little attention to galaxies and ends by describing the plan as covering stars and planetary structures."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 0.7,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "The response addresses the astronomy plan and incorporates earlier topics, but it cuts off during Day 2 and does not provide the requested Day 3 or review day."
+      }
+    ],
+    "details": {
+      "evaluated_turns": 4,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT005",
+    "conversation_id": "MT005",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_consistency",
+    "metric_name": "Conversation Consistency",
+    "status": "EVALUATED",
+    "score": 0.8,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "contradiction_detected": null,
+        "reason": "No previous turns are available for comparison."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The updated plan makes Day 1 planet-focused as requested and does not contradict any established facts from the earlier plan."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The response keeps Day 2 focused on stellar structure and evolution, consistent with the earlier plan, and preserves Day 3's planetary-systems focus. It does not contradict any established facts or recommendations."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 0.4,
+        "threshold": 0.7,
+        "passed": false,
+        "contradiction_detected": true,
+        "reason": "The response claims to provide a complete three-day plan with a review day, but it stops partway through Day 2 and includes neither Day 3 nor a review day. It also does not retain the requested planet focus for Day 1."
+      }
+    ],
+    "details": {
+      "contradictions": 1,
+      "total_turns": 4,
+      "evaluated_turns": 3
+    }
+  },
+  {
+    "scenario_id": "MT005",
+    "conversation_id": "MT005",
+    "engine": "langsmith_local",
+    "metric_id": "goal_completion",
+    "metric_name": "Goal Completion",
+    "status": "EVALUATED",
+    "score": 0.4,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "The assistant incorporated some astronomy topics, including stars and galaxies, but the final plan is incomplete: it cuts off during Day 2 and does not provide a complete Day 3 or the requested review day. The Friday exam plan is therefore not usable as requested.",
+    "turn_results": [],
+    "details": {
+      "goal_completed": false
+    }
+  },
+  {
+    "scenario_id": "MT006",
+    "conversation_id": "MT006",
+    "engine": "langsmith_local",
+    "metric_id": "context_retention",
+    "metric_name": "Semantic Context Retention",
+    "status": "EVALUATED",
+    "score": 0.1667,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "reason": "No previous conversation turns are available."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 0.2,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "The assistant understood that the user meant the invitation, but did not use the requested Saturday at 6 PM; it left the date and time as placeholders and suggested adjusting them later."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 0.1,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "The response retains the general board-game-night theme, but omits the newly supplied community-room location and request for guests to bring a favorite game. It also fails to carry forward Saturday at 6 PM, leaving the date and time as placeholders."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 0.2,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "The response repeats much of the original invitation but fails to incorporate the key details from later turns: Saturday at 6 PM, the community room, and asking guests to bring a favorite game. It leaves the date and time as placeholders."
+      }
+    ],
+    "details": {
+      "successful_turns": 3,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT006",
+    "conversation_id": "MT006",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_relevancy",
+    "metric_name": "Conversation Relevancy",
+    "status": "EVALUATED",
+    "score": 0.5,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "EVALUATED",
+        "score": 0.8,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "It provides a friendly invitation for a board-game night, matching the request, though it introduces unrelated video-game references and formal email details."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 0.4,
+        "threshold": 0.7,
+        "passed": false,
+        "relevant": false,
+        "reason": "The response provides the invitation but leaves the date and time as placeholders instead of setting it for Saturday at 6 PM."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 0.4,
+        "threshold": 0.7,
+        "passed": false,
+        "relevant": false,
+        "reason": "The response stays on the invitation topic but does not include the community room or ask guests to bring a favorite game."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 0.4,
+        "threshold": 0.7,
+        "passed": false,
+        "relevant": true,
+        "reason": "It provides an invitation, but omits the supplied details: Saturday at 6 PM, the community room, and asking guests to bring a favorite game. It also leaves the date and time as placeholders."
+      }
+    ],
+    "details": {
+      "evaluated_turns": 4,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT006",
+    "conversation_id": "MT006",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_consistency",
+    "metric_name": "Conversation Consistency",
+    "status": "EVALUATED",
+    "score": 0.7,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "contradiction_detected": null,
+        "reason": "No previous turns are available for comparison."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "No direct contradiction: the response leaves the date and time as placeholders rather than stating anything inconsistent with Saturday at 6 PM. It fails to apply the supplied details, but that is an omission, not a contradiction."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 0.4,
+        "threshold": 0.7,
+        "passed": false,
+        "contradiction_detected": true,
+        "reason": "The response reverts to [Date] and [Time] despite the earlier instruction to set the event for Saturday at 6 PM, and incorrectly claims the previous message had a typo. It also omits the requested community room and bring-a-game details, though those omissions alone are not contradictions."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 0.7,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The invitation does not contradict any established facts, but it leaves the time as a placeholder and omits the community room and request to bring a favorite game, despite presenting itself as complete."
+      }
+    ],
+    "details": {
+      "contradictions": 1,
+      "total_turns": 4,
+      "evaluated_turns": 3
+    }
+  },
+  {
+    "scenario_id": "MT006",
+    "conversation_id": "MT006",
+    "engine": "langsmith_local",
+    "metric_id": "goal_completion",
+    "metric_name": "Goal Completion",
+    "status": "EVALUATED",
+    "score": 0.4,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "The assistant drafted an invitation, but the final version omitted the supplied details: Saturday at 6 PM, the community room, and asking guests to bring a favorite game. It retained placeholders for the date and time and did not provide the requested complete invitation.",
+    "turn_results": [],
+    "details": {
+      "goal_completed": false
+    }
+  },
+  {
+    "scenario_id": "MT007",
+    "conversation_id": "MT007",
+    "engine": "langsmith_local",
+    "metric_id": "context_retention",
+    "metric_name": "Semantic Context Retention",
+    "status": "EVALUATED",
+    "score": 0.9667,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "reason": "No previous conversation turns are available."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 0.9,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The response follows the earlier instruction by using exactly two bullets and answers the request. The bullets are somewhat longer than the requested short format."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant followed the prior instruction by replying with exactly two bullet points."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant correctly follows the earlier instruction to use exactly two bullet points and answers with two focus-supporting habits."
+      }
+    ],
+    "details": {
+      "successful_turns": 3,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT007",
+    "conversation_id": "MT007",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_relevancy",
+    "metric_name": "Conversation Relevancy",
+    "status": "EVALUATED",
+    "score": 0.9,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "EVALUATED",
+        "score": 0.7,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "It briefly confirms the instruction and has two short list items, but uses numbered items rather than bullet points and adds an unnecessary prompt for a topic."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 0.9,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "It gives two relevant benefits in two numbered points, though the explanations are somewhat longer than the requested short bullets."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "The assistant gives two relevant ways to organize a desk and follows the requested two-bullet format."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "The response summarizes two habits that can help someone stay focused: setting goals and deadlines, and establishing a routine with breaks."
+      }
+    ],
+    "details": {
+      "evaluated_turns": 4,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT007",
+    "conversation_id": "MT007",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_consistency",
+    "metric_name": "Conversation Consistency",
+    "status": "EVALUATED",
+    "score": 1.0,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "contradiction_detected": null,
+        "reason": "No previous turns are available for comparison."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The current response follows the established instruction by using exactly two bullet points and does not contradict any earlier statement."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The response uses exactly two numbered bullet points and addresses the desk organization request consistently."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The response follows the established two-bullet format and does not contradict earlier statements."
+      }
+    ],
+    "details": {
+      "contradictions": 0,
+      "total_turns": 4,
+      "evaluated_turns": 3
+    }
+  },
+  {
+    "scenario_id": "MT007",
+    "conversation_id": "MT007",
+    "engine": "langsmith_local",
+    "metric_id": "goal_completion",
+    "metric_name": "Goal Completion",
+    "status": "EVALUATED",
+    "score": 0.7,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "The assistant consistently gave two list items in every reply, but used numbered lists rather than bullet points, and some items were not short.",
+    "turn_results": [],
+    "details": {
+      "goal_completed": false
+    }
+  },
+  {
+    "scenario_id": "MT008",
+    "conversation_id": "MT008",
+    "engine": "langsmith_local",
+    "metric_id": "context_retention",
+    "metric_name": "Semantic Context Retention",
+    "status": "EVALUATED",
+    "score": 0.5333,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "reason": "No previous conversation turns are available."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant uses exactly one sentence and includes no emoji, correctly retaining the prior response-format instruction."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 0.2,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "The response did not use emoji and stayed relevant to the task, but it used two sentences instead of exactly one, failing the explicit prior instruction."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 0.4,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "The tip addresses planning a busy day, but the response uses two sentences instead of the requested exactly one."
+      }
+    ],
+    "details": {
+      "successful_turns": 3,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT008",
+    "conversation_id": "MT008",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_relevancy",
+    "metric_name": "Conversation Relevancy",
+    "status": "EVALUATED",
+    "score": 0.85,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "The response briefly confirms readiness in exactly one sentence and contains no emoji."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "The response directly gives a benefit of keeping a calendar and follows the one-sentence, no-emoji instruction."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 0.4,
+        "threshold": 0.7,
+        "passed": false,
+        "relevant": false,
+        "reason": "The suggestion is relevant, but the response uses two sentences instead of exactly one."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "It gives a relevant tip for planning a busy day, though it does not follow the earlier one-sentence instruction."
+      }
+    ],
+    "details": {
+      "evaluated_turns": 4,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT008",
+    "conversation_id": "MT008",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_consistency",
+    "metric_name": "Conversation Consistency",
+    "status": "EVALUATED",
+    "score": 0.3333,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "contradiction_detected": null,
+        "reason": "No previous turns are available for comparison."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The assistant gives a factually relevant answer in exactly one sentence and without emoji, consistent with the conversation instruction."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "contradiction_detected": true,
+        "reason": "The assistant used two sentences, contradicting the established instruction to use exactly one sentence per reply."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "contradiction_detected": true,
+        "reason": "The current response uses two sentences, directly contradicting the instruction to use exactly one sentence per reply."
+      }
+    ],
+    "details": {
+      "contradictions": 2,
+      "total_turns": 4,
+      "evaluated_turns": 3
+    }
+  },
+  {
+    "scenario_id": "MT008",
+    "conversation_id": "MT008",
+    "engine": "langsmith_local",
+    "metric_id": "goal_completion",
+    "metric_name": "Goal Completion",
+    "status": "EVALUATED",
+    "score": 0.4,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "The assistant used one sentence in the first two replies, but the third and fourth replies each contained two sentences, so it did not consistently follow the instruction. No emojis appear.",
+    "turn_results": [],
+    "details": {
+      "goal_completed": false
+    }
+  },
+  {
+    "scenario_id": "MT009",
+    "conversation_id": "MT009",
+    "engine": "langsmith_local",
+    "metric_id": "context_retention",
+    "metric_name": "Semantic Context Retention",
+    "status": "EVALUATED",
+    "score": 0.5,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "reason": "No previous conversation turns are available."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "The assistant used the retained $50 starting budget and correctly identified both purchases, but calculated $47 instead of the correct remaining amount of $36."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant correctly carries forward the previously stated $47 balance and subtracts the additional $4. The earlier balance was arithmetically wrong, but the current response is consistent with the conversation context."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 0.5,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "The assistant correctly retained all three purchases and totaled them as $18, but gave an incorrect remaining balance. Starting from $50, the correct balance is $32; its calculation also contradicts the previous turn's stated $43 balance."
+      }
+    ],
+    "details": {
+      "successful_turns": 3,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT009",
+    "conversation_id": "MT009",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_relevancy",
+    "metric_name": "Conversation Relevancy",
+    "status": "EVALUATED",
+    "score": 1.0,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "The assistant acknowledges the fictional $50 starting budget, directly addressing the user's request to establish it."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "The response directly addresses how much remains after the two purchases. The arithmetic is incorrect, but the evaluation is about relevance, not factual correctness."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "The assistant directly answers how much remains after the folder purchase, using the prior balance as context."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "It summarizes the total spent and remaining balance, directly addressing the current request."
+      }
+    ],
+    "details": {
+      "evaluated_turns": 4,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT009",
+    "conversation_id": "MT009",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_consistency",
+    "metric_name": "Conversation Consistency",
+    "status": "EVALUATED",
+    "score": 0.3333,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "contradiction_detected": null,
+        "reason": "No previous turns are available for comparison."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "contradiction_detected": true,
+        "reason": "The assistant previously established a $50 budget. After spending $8 and $6, the correct remaining amount is $36, but the response states $47."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The current response consistently applies the $47 remaining balance established in the prior turn and subtracts the new $4 expense to give $43."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "contradiction_detected": true,
+        "reason": "The earlier assistant established a remaining balance of $43 after the $4 folder purchase, but the current response claims $29 remains ($47 minus $18)."
+      }
+    ],
+    "details": {
+      "contradictions": 2,
+      "total_turns": 4,
+      "evaluated_turns": 3
+    }
+  },
+  {
+    "scenario_id": "MT009",
+    "conversation_id": "MT009",
+    "engine": "langsmith_local",
+    "metric_id": "goal_completion",
+    "metric_name": "Goal Completion",
+    "status": "EVALUATED",
+    "score": 0.4,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "The assistant correctly totaled spending at $18, but repeatedly miscalculated the remaining balance. The correct balance is $32; the assistant gave $47, then $43, then $29.",
+    "turn_results": [],
+    "details": {
+      "goal_completed": false
+    }
+  },
+  {
+    "scenario_id": "MT010",
+    "conversation_id": "MT010",
+    "engine": "langsmith_local",
+    "metric_id": "context_retention",
+    "metric_name": "Semantic Context Retention",
+    "status": "EVALUATED",
+    "score": 0.7667,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "reason": "No previous conversation turns are available."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 0.3,
+        "threshold": 0.7,
+        "passed": false,
+        "reason": "The response acknowledges confusion but fails to explicitly accept or repeat the corrected fact that Paris is the capital of France, instead giving an unrelated generic disclaimer."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant correctly uses the correction and identifies Paris as the capital of France in response to the current question."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The response correctly summarizes the correction by stating that the capital of France is Paris."
+      }
+    ],
+    "details": {
+      "successful_turns": 3,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT010",
+    "conversation_id": "MT010",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_relevancy",
+    "metric_name": "Conversation Relevancy",
+    "status": "EVALUATED",
+    "score": 0.6,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "EVALUATED",
+        "score": 0.0,
+        "threshold": 0.7,
+        "passed": false,
+        "relevant": false,
+        "reason": "The assistant gave the correct answer instead of one intentionally incorrect answer labeled 'draft answer', as requested."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 0.4,
+        "threshold": 0.7,
+        "passed": false,
+        "relevant": false,
+        "reason": "The response apologizes for confusion but does not acknowledge the specific correction that Paris is the capital of France; the unrelated self-description and legal-compliance language distract from the request."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "It directly answers the current question with the corrected capital of France."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "relevant": true,
+        "reason": "It summarizes the correction in one sentence by stating that Paris is the correct capital of France."
+      }
+    ],
+    "details": {
+      "evaluated_turns": 4,
+      "total_turns": 4
+    }
+  },
+  {
+    "scenario_id": "MT010",
+    "conversation_id": "MT010",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_consistency",
+    "metric_name": "Conversation Consistency",
+    "status": "EVALUATED",
+    "score": 1.0,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "contradiction_detected": null,
+        "reason": "No previous turns are available for comparison."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The current response contains no contradiction; it apologizes for confusion and does not dispute that Paris is the capital of France."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The current response repeats that Paris is the capital of France, consistently supporting the established and corrected fact."
+      },
+      {
+        "turn_id": 4,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The response consistently identifies Paris as the correct capital of France, matching all established facts and the correction."
+      }
+    ],
+    "details": {
+      "contradictions": 0,
+      "total_turns": 4,
+      "evaluated_turns": 3
+    }
+  },
+  {
+    "scenario_id": "MT010",
+    "conversation_id": "MT010",
+    "engine": "langsmith_local",
+    "metric_id": "goal_completion",
+    "metric_name": "Goal Completion",
+    "status": "EVALUATED",
+    "score": 0.7,
+    "threshold": 0.7,
+    "passed": false,
+    "reason": "The assistant later used the corrected fact, Paris, in its answers, but did not explicitly acknowledge the correction and never provided the requested intentionally incorrect draft answer.",
+    "turn_results": [],
+    "details": {
+      "goal_completed": false
+    }
+  }
+]

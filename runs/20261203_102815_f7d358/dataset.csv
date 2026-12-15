@@ -1,0 +1,4 @@
+﻿id,test_type,question,expected_output,actual_output,test_category,question_type,reference_context,tags
+AI_001,factual,What is the capital of France?,Paris is the capital of France.,The capital of France is Paris.,general,short_answer,Paris is the capital city of France.,expected_pass
+AI_002,factual,What is the largest planet in the Solar System?,Jupiter is the largest planet in the Solar System.,Saturn is the largest planet in the Solar System.,science,short_answer,Jupiter is the largest planet in the Solar System.,expected_fail
+AI_009,functional,How can a customer reset their password?,"The customer should use the Forgot Password option, enter the registered email, and follow the reset link.","Select Forgot Password, enter the registered email address, and use the link sent by email to create a new password.",support,procedure,Password reset requires the Forgot Password flow and access to the registered email.,expected_pass

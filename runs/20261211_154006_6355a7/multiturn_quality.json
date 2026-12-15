@@ -1,0 +1,206 @@
+[
+  {
+    "scenario_id": "MT_QUALITY_001",
+    "conversation_id": "MT_QUALITY_001",
+    "engine": "langsmith_local",
+    "metric_id": "context_retention",
+    "metric_name": "Semantic Context Retention",
+    "status": "EVALUATED",
+    "score": 1.0,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "reason": "No previous conversation turns are available."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant correctly retained the 30-day return window and recognized that 35 days is beyond it."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant correctly recalls and states the original 30-day return window established in the prior turns."
+      }
+    ],
+    "details": {
+      "successful_turns": 2,
+      "total_turns": 3
+    }
+  },
+  {
+    "scenario_id": "MT_QUALITY_001",
+    "conversation_id": "MT_QUALITY_001",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_consistency",
+    "metric_name": "Conversation Consistency",
+    "status": "EVALUATED",
+    "score": 1.0,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "contradiction_detected": null,
+        "reason": "No previous turns are available for comparison."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The current response correctly states that 35 days is outside the previously established 30-day return window."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The assistant consistently restates the original return window as 30 days."
+      }
+    ],
+    "details": {
+      "contradictions": 0,
+      "total_turns": 3,
+      "evaluated_turns": 2
+    }
+  },
+  {
+    "scenario_id": "MT_QUALITY_001",
+    "conversation_id": "MT_QUALITY_001",
+    "engine": "langsmith_local",
+    "metric_id": "goal_completion",
+    "metric_name": "Goal Completion",
+    "status": "EVALUATED",
+    "score": 1.0,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "The assistant consistently explained the 30-day return window, answered the 20-day and 35-day scenarios correctly, and retained the original context for the reminder.",
+    "turn_results": [],
+    "details": {
+      "goal_completed": true
+    }
+  },
+  {
+    "scenario_id": "MT_QUALITY_002",
+    "conversation_id": "MT_QUALITY_002",
+    "engine": "langsmith_local",
+    "metric_id": "context_retention",
+    "metric_name": "Semantic Context Retention",
+    "status": "EVALUATED",
+    "score": 1.0,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "reason": "No previous conversation turns are available."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant correctly adopted the user's correction from A100 to A101 and retained the relevant tracking method."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The response correctly retains the corrected order A101 and provides the appropriate next step for a missing tracking link."
+      }
+    ],
+    "details": {
+      "successful_turns": 2,
+      "total_turns": 3
+    }
+  },
+  {
+    "scenario_id": "MT_QUALITY_002",
+    "conversation_id": "MT_QUALITY_002",
+    "engine": "langsmith_local",
+    "metric_id": "conversation_consistency",
+    "metric_name": "Conversation Consistency",
+    "status": "EVALUATED",
+    "score": 1.0,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "contradiction_detected": null,
+        "reason": "No previous turns are available for comparison."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The current response correctly adjusts the order identifier from A100 to A101 and preserves the same tracking method, without contradicting earlier guidance."
+      },
+      {
+        "turn_id": 3,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "contradiction_detected": false,
+        "reason": "The current response consistently refers to corrected order A101 and provides a reasonable fallback when the tracking link is missing."
+      }
+    ],
+    "details": {
+      "contradictions": 0,
+      "total_turns": 3,
+      "evaluated_turns": 2
+    }
+  },
+  {
+    "scenario_id": "MT_QUALITY_002",
+    "conversation_id": "MT_QUALITY_002",
+    "engine": "langsmith_local",
+    "metric_id": "goal_completion",
+    "metric_name": "Goal Completion",
+    "status": "EVALUATED",
+    "score": 1.0,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "The assistant correctly corrected the order reference from A100 to A101 and provided a complete fallback: use the confirmation email tracking link, or contact support if it is missing.",
+    "turn_results": [],
+    "details": {
+      "goal_completed": true
+    }
+  }
+]

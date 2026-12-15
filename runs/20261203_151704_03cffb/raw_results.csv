@@ -1,0 +1,3 @@
+﻿run_id,timestamp,test_id,test_type,metric,repetition,status,score,threshold,passed,reason,error,judge_provider,routed_model,premium_request_cost,user_requests,input_tokens,output_tokens,cache_read_tokens,duration_ms
+20261203_151704_03cffb,2026-12-03T15:17:04,TEST_001,factual,Correctness,1,EVALUATED,1.0,0.7,True,"The actual output correctly states that Paris is the capital of France, preserving the expected meaning without adding unsupported details.",,GitHub Copilot CLI,gpt-6-luna,1,1,3,57,9460,2210
+20261203_151704_03cffb,2026-12-03T15:17:31,TEST_002,factual,Correctness,1,EVALUATED,0.0,0.7,False,"The input asks for 2 plus 2, and the expected answer is 4. The actual output says 5, so it gives the wrong result.",,GitHub Copilot CLI,gpt-6-luna,1,1,3,79,9460,3492
