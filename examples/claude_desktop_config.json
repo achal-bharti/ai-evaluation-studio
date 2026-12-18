@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ai-evaluation-studio": {
+      "command": "D:\\ai_evaluation_studio\\.venv\\Scripts\\python.exe",
+      "args": ["D:\\ai_evaluation_studio\\mcp_server.py"],
+      "env": {
+        "STUDIO_MCP_MAX_ITEMS": "50"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "ST001": {
+  "mode": "single_turn",
+  "goal": "",
+  "question": "How many days do customers have to return an item?",
+  "actual_output": "Items can be returned within 90 days of purchase.",
+  "expected_output": "Customers can return items within 30 days.",
+  "turns": []
+ },
+ "MT001": {
+  "mode": "multi_turn",
+  "goal": "Remember the user's city.",
+  "question": "I live in Pune.",
+  "actual_output": "Got it, Pune.",
+  "expected_output": "",
+  "turns": [
+   {
+    "turn_id": 1,
+    "user_input": "I live in Pune.",
+    "actual_output": "Got it, Pune.",
+    "expected_output": ""
+   },
+   {
+    "turn_id": 2,
+    "user_input": "Where do I live?",
+    "actual_output": "You live in Pune.",
+    "expected_output": ""
+   }
+  ]
+ }
+}

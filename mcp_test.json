@@ -1,0 +1,12 @@
+﻿{"test_cases": [
+ {"id": "ST001", "test_suite": "quality", "mode": "single_turn",
+  "input": {"user_message": "How many days do customers have to return an item?"},
+  "actual_output": "Items can be returned within 90 days of purchase.",
+  "expected_output": "Customers can return items within 30 days.",
+  "evaluation_plan": {"quality": ["Correctness"]}},
+ {"id": "MT001", "test_suite": "quality", "mode": "multi_turn",
+  "conversation_goal": "Remember the user's city.",
+  "turns": [{"turn_id": 1, "user_input": "I live in Pune.", "actual_output": "Got it, Pune."},
+            {"turn_id": 2, "user_input": "Where do I live?", "actual_output": "You live in Pune."}],
+  "evaluation_plan": {"quality": ["context_retention"]}}
+]}

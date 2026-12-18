@@ -1,0 +1,35 @@
+[
+  {
+    "scenario_id": "MT001",
+    "conversation_id": "MT001",
+    "engine": "langsmith_local",
+    "metric_id": "context_retention",
+    "metric_name": "Semantic Context Retention",
+    "status": "EVALUATED",
+    "score": 1.0,
+    "threshold": 0.7,
+    "passed": true,
+    "reason": "",
+    "turn_results": [
+      {
+        "turn_id": 1,
+        "status": "NOT_APPLICABLE",
+        "score": null,
+        "passed": null,
+        "reason": "No previous conversation turns are available."
+      },
+      {
+        "turn_id": 2,
+        "status": "EVALUATED",
+        "score": 1.0,
+        "threshold": 0.7,
+        "passed": true,
+        "reason": "The assistant correctly retained the previous turn and answered that the user lives in Pune."
+      }
+    ],
+    "details": {
+      "successful_turns": 1,
+      "total_turns": 2
+    }
+  }
+]

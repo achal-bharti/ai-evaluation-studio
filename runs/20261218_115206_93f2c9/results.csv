@@ -1,0 +1,2 @@
+﻿test_id,metric,judge_provider,status,final_score,passed,threshold,aggregation,mean,median,minimum,maximum,standard_deviation,unstable,successful_runs,requested_runs,error_count,not_applicable_count,reasons,errors,routed_models,premium_request_cost,user_requests,input_tokens,output_tokens,duration_ms
+ST001,Correctness,GitHub Copilot CLI,FAIL,0.0,False,0.7,Mean,0.0,0.0,0.0,0.0,0.0,False,1,1,0,0,"The actual output states a 90-day return period, which directly contradicts the expected 30-day limit.",,mai-code-2-flash,1.0,1.0,6976.0,56.0,3760.0
