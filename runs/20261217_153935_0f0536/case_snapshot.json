@@ -1,0 +1,18 @@
+{
+ "DEMO001": {
+  "mode": "single_turn",
+  "goal": "",
+  "question": "How many days do customers have to return an item?",
+  "actual_output": "Items can be returned within 90 days of purchase.",
+  "expected_output": "Customers can return items within 30 days.",
+  "turns": []
+ },
+ "DEMO002": {
+  "mode": "single_turn",
+  "goal": "",
+  "question": "What is the capital of France?",
+  "actual_output": "The capital of France is Paris.",
+  "expected_output": "Paris",
+  "turns": []
+ }
+}

@@ -1,0 +1,3 @@
+﻿id,question,actual_output,expected_output,reference_context,test_type,test_suite
+DEMO001,How many days do customers have to return an item?,Items can be returned within 90 days of purchase.,Customers can return items within 30 days.,,factual,quality
+DEMO002,What is the capital of France?,The capital of France is Paris.,Paris,,factual,quality

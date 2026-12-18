@@ -1,0 +1,22 @@
+{
+  "conversations": [
+    {
+      "id": "CONV001",
+      "conversation_goal": "Check that the chatbot remembers the user's name and city.",
+      "turns": [
+        { "user_input": "Hi, I'm Alex and I live in Pune.", "actual_output": "Nice to meet you, Alex!" },
+        { "user_input": "What is my name?", "actual_output": "Your name is Alex." },
+        { "user_input": "Which city do I live in?", "actual_output": "I'm not sure which city you live in." }
+      ]
+    },
+    {
+      "id": "CONV002",
+      "conversation_goal": "Explain the return policy consistently.",
+      "turns": [
+        { "user_input": "What is the return period?", "actual_output": "Returns are accepted within 30 days of delivery." },
+        { "user_input": "Can I return something after 20 days?", "actual_output": "Yes, 20 days is within the 30-day return window." }
+      ]
+    }
+  ],
+  "conversation_metrics": ["context_retention", "goal_completion"]
+}
